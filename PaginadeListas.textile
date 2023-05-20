@@ -1,0 +1,22 @@
+<html>
+<body>
+<center><h1>Mi primera Pagina</h1></center>
+<br>
+<hr>
+Listas no ordenadas ... 
+<ul>
+<li type="disk">ejemplo 1</li>
+<li type="circle">ejemplo 2</li>
+<li type="square">ejemplo 3</li>
+</ul>
+
+Listas ordenadas ...
+<ol>
+<li value="7">ejemplo 1</li>
+<li>ejemplo 2</li>
+<li>ejemplo 3</li>
+</ol>
+</Body>
+</html>
+
+
